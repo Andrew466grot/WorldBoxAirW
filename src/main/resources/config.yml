@@ -1,16 +1,107 @@
-rarity-chances:
-  COMMON: 30
-  UNCOMMON: 20
-  RARE: 15
-  EPIC: 12
-  LEGENDARY: 9
-  MYTHIC: 6
-  DIVINE: 5
-  COSMIC: 3
-airdrop:
-  near-min-distance: 30
-  near-max-distance: 80
-  far-min-distance: 500
-  far-max-distance: 1200
+
+# =====================================
+#        WORLDBOX RARITY
+#             CONFIG
+# =====================================
+
+settings:
+  prefix: "&8[&bWorldBox&dRarity&8] "
+  debug: false
+
+# Автоматические аирдропы
+automatic-drops:
+  enabled: true
+  interval-minutes: 10
+  type: far
+  rarity: random
+
+  min-distance: 500
+  max-distance: 1200
+
   announce: true
-  protect-container: true
+  announce-coordinates: true
+
+# Время жизни аирдропа
+drop-lifetime:
+  seconds: 180
+  remove-when-empty: true
+  remove-leftover-items: true
+
+# Защита сундуков
+protection:
+  prevent-breaking: true
+  prevent-explosions: true
+  prevent-pistons: true
+  allow-opening: true
+  allow-taking-items: true
+
+# Редкости и вероятности
+rarities:
+  common:
+    chance: 30
+    display-name: "&7Обычная"
+    color: GRAY
+
+  uncommon:
+    chance: 20
+    display-name: "&aНеобычная"
+    color: GREEN
+
+  rare:
+    chance: 15
+    display-name: "&9Редкая"
+    color: BLUE
+
+  epic:
+    chance: 12
+    display-name: "&5Эпическая"
+    color: DARK_PURPLE
+
+  legendary:
+    chance: 9
+    display-name: "&6Легендарная"
+    color: GOLD
+
+  mythic:
+    chance: 6
+    display-name: "&dМифическая"
+    color: LIGHT_PURPLE
+
+  divine:
+    chance: 5
+    display-name: "&bБожественная"
+    color: AQUA
+
+  cosmic:
+    chance: 3
+    display-name: "&cКосмическая"
+    color: RED
+
+# Эффекты появления
+effects:
+  particles: true
+  sounds: true
+  lightning: false
+  particle-count: 100
+
+# Телепортация
+teleport:
+  near-enabled: true
+  far-enabled: true
+  safe-location: true
+
+# Команды и подсказки
+commands:
+  tab-completion: true
+  show-help-on-unknown-command: true
+
+# Сообщения
+messages:
+  spawn: "&d✦ &fПоявился аирдроп! Редкость: {rarity} &7Координаты: {x}, {y}, {z}"
+  empty: "&aАирдроп полностью собран и исчез!"
+  expired: "&cВремя аирдропа истекло! Остатки наград исчезли."
+  auto-enabled: "&aАвтоматические аирдропы включены!"
+  auto-disabled: "&cАвтоматические аирдропы выключены!"
+  no-drops: "&cСейчас нет активных аирдропов!"
+  no-permission: "&cУ тебя нет прав!"
+  reloaded: "&aНастройки успешно перезагружены!"
