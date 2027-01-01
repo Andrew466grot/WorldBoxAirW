@@ -1,0 +1,12 @@
+name: WorldBoxRarity
+version: 2.0.0
+main: me.worldbox.rarity.WorldBoxRarity
+api-version: '1.21'
+commands:
+  wbr:
+    description: WorldBoxRarity commands
+    usage: /wbr help
+    permission: worldboxrarity.admin
+permissions:
+  worldboxrarity.admin:
+    default: op

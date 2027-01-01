@@ -1,0 +1,16 @@
+rarity-chances:
+  COMMON: 30
+  UNCOMMON: 20
+  RARE: 15
+  EPIC: 12
+  LEGENDARY: 9
+  MYTHIC: 6
+  DIVINE: 5
+  COSMIC: 3
+airdrop:
+  near-min-distance: 30
+  near-max-distance: 80
+  far-min-distance: 500
+  far-max-distance: 1200
+  announce: true
+  protect-container: true
